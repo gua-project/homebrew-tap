@@ -1,16 +1,16 @@
 class GuaQa < Formula
   desc "Run game UI and visual tests locally or with Gua Cloud"
   homepage "https://github.com/gua-project/gua-qa"
-  version "0.1.5"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gua-project/gua-qa/releases/download/gua-qa-v0.1.5/gua-qa-osx-arm64.tar.gz"
-      sha256 "b09700f4b9ef192f7eacb62d47d26a32e4893dc4335507fed03361d949ba9fcf"
+      url "https://github.com/gua-project/gua-qa/releases/download/gua-qa-v1.0.0/gua-qa-osx-arm64.tar.gz"
+      sha256 "01e3d814578064df2756192a4ac6d4f9c865d707934dc40115cf0d1f3e045c35"
     else
-      url "https://github.com/gua-project/gua-qa/releases/download/gua-qa-v0.1.5/gua-qa-osx-x64.tar.gz"
-      sha256 "3c365f67468f23da52ef024cc0918abbad126718d011474d940bdbebd1013560"
+      url "https://github.com/gua-project/gua-qa/releases/download/gua-qa-v1.0.0/gua-qa-osx-x64.tar.gz"
+      sha256 "871be47947a2a5d39d57041b372de7f0a6edb9d6a118f0e6014b6ac5a3228be0"
     end
   end
 
